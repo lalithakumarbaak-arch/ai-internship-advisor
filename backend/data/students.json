@@ -1,0 +1,82 @@
+[
+  {
+    "student_id": "STU001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@alcottintern.edu",
+    "department": "AI & Data Science",
+    "start_date": "2026-10-08",
+    "duration_days": 60,
+    "mentor": "Dr. Kavita Nair",
+    "weekly_target_hours": 18
+  },
+  {
+    "student_id": "STU002",
+    "name": "Priya Patel",
+    "email": "priya.patel@alcottintern.edu",
+    "department": "Computer Science",
+    "start_date": "2026-10-15",
+    "duration_days": 60,
+    "mentor": "Dr. Kavita Nair",
+    "weekly_target_hours": 16
+  },
+  {
+    "student_id": "STU003",
+    "name": "Rohan Verma",
+    "email": "rohan.verma@alcottintern.edu",
+    "department": "Machine Learning",
+    "start_date": "2026-10-10",
+    "duration_days": 60,
+    "mentor": "Prof. Siddharth Rao",
+    "weekly_target_hours": 15
+  },
+  {
+    "student_id": "STU004",
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@alcottintern.edu",
+    "department": "AI & Data Science",
+    "start_date": "2026-10-22",
+    "duration_days": 60,
+    "mentor": "Dr. Kavita Nair",
+    "weekly_target_hours": 16
+  },
+  {
+    "student_id": "STU005",
+    "name": "Vikram Reddy",
+    "email": "vikram.reddy@alcottintern.edu",
+    "department": "Data Engineering",
+    "start_date": "2026-10-14",
+    "duration_days": 60,
+    "mentor": "Prof. Siddharth Rao",
+    "weekly_target_hours": 14
+  },
+  {
+    "student_id": "STU006",
+    "name": "Sneha Kulkarni",
+    "email": "sneha.kulkarni@alcottintern.edu",
+    "department": "Software Engineering",
+    "start_date": "2026-11-05",
+    "duration_days": 60,
+    "mentor": "Meera Krishnan",
+    "weekly_target_hours": 15
+  },
+  {
+    "student_id": "STU007",
+    "name": "Karthik Nair",
+    "email": "karthik.nair@alcottintern.edu",
+    "department": "Information Technology",
+    "start_date": "2026-10-18",
+    "duration_days": 60,
+    "mentor": "Meera Krishnan",
+    "weekly_target_hours": 15
+  },
+  {
+    "student_id": "STU008",
+    "name": "Meera Joshi",
+    "email": "meera.joshi@alcottintern.edu",
+    "department": "AI & Data Science",
+    "start_date": "2026-11-16",
+    "duration_days": 60,
+    "mentor": "Dr. Kavita Nair",
+    "weekly_target_hours": 16
+  }
+]

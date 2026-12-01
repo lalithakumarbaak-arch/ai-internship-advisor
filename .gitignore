@@ -1,0 +1,16 @@
+# Python / Flask
+backend/.venv/
+backend/__pycache__/
+backend/nltk_data/
+*.py[cod]
+*.log
+
+# Node / React / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,996 @@
+{
+  "tasks_catalog": [
+    {
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "category": "NLP & Onboarding",
+      "estimated_hours": 6,
+      "description": "Build an interactive registration assistant that validates student profiles and automates onboarding workflows.",
+      "resources": [
+        {
+          "title": "Flask Form Validation & REST Design",
+          "type": "Guide",
+          "duration": "35 min"
+        },
+        {
+          "title": "React Controlled Forms Best Practices",
+          "type": "Tutorial",
+          "duration": "25 min"
+        }
+      ]
+    },
+    {
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "category": "Machine Learning",
+      "estimated_hours": 8,
+      "description": "Implement content-based and rule-assisted recommendation logic tailored to user progress and skills.",
+      "resources": [
+        {
+          "title": "Scikit-learn Cosine Similarity & Vectorization",
+          "type": "Docs",
+          "duration": "40 min"
+        },
+        {
+          "title": "Building Hybrid Recommenders in Python",
+          "type": "Article",
+          "duration": "30 min"
+        }
+      ]
+    },
+    {
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "category": "AI & NLP",
+      "estimated_hours": 7,
+      "description": "Match student interests and department specialization with relevant capstone project topics.",
+      "resources": [
+        {
+          "title": "TF-IDF Feature Extraction with Scikit-learn",
+          "type": "Guide",
+          "duration": "30 min"
+        },
+        {
+          "title": "Structuring Domain Taxonomies in JSON",
+          "type": "Tutorial",
+          "duration": "20 min"
+        }
+      ]
+    },
+    {
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "category": "NLP",
+      "estimated_hours": 8,
+      "description": "Parse and evaluate student resumes using NLTK tokenization, keyword scoring, and actionable feedback.",
+      "resources": [
+        {
+          "title": "NLTK Tokenization & Lemmatization Pipeline",
+          "type": "Guide",
+          "duration": "45 min"
+        },
+        {
+          "title": "ATS Keyword Scoring Heuristics",
+          "type": "Article",
+          "duration": "25 min"
+        }
+      ]
+    },
+    {
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "category": "Conversational AI",
+      "estimated_hours": 7,
+      "description": "Create an AI guidance assistant for career paths, skill gaps, and interview readiness.",
+      "resources": [
+        {
+          "title": "Intent Classification for Career Chatbots",
+          "type": "Tutorial",
+          "duration": "35 min"
+        },
+        {
+          "title": "Designing Contextual Prompt Flows",
+          "type": "Guide",
+          "duration": "25 min"
+        }
+      ]
+    },
+    {
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "category": "Data Validation",
+      "estimated_hours": 5,
+      "description": "Verify internship completion credentials using structured metadata checks and verification codes.",
+      "resources": [
+        {
+          "title": "Hash & Checksum Verification in Python",
+          "type": "Docs",
+          "duration": "20 min"
+        },
+        {
+          "title": "Generating Verifiable PDF Certificates",
+          "type": "Tutorial",
+          "duration": "30 min"
+        }
+      ]
+    },
+    {
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "category": "Rule Engine",
+      "estimated_hours": 5,
+      "description": "Evaluate student eligibility criteria across prerequisites, attendance, and minimum completion thresholds.",
+      "resources": [
+        {
+          "title": "Designing Transparent Rule Engines in Python",
+          "type": "Guide",
+          "duration": "25 min"
+        },
+        {
+          "title": "Pandas Conditional Filtering Patterns",
+          "type": "Docs",
+          "duration": "20 min"
+        }
+      ]
+    },
+    {
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "category": "NLP",
+      "estimated_hours": 8,
+      "description": "Develop an NLP-powered student query assistant capable of intent detection and live data lookup.",
+      "resources": [
+        {
+          "title": "NLTK Stopwords, Stemming vs Lemmatization",
+          "type": "Tutorial",
+          "duration": "30 min"
+        },
+        {
+          "title": "Building Data-Grounded QA Handlers",
+          "type": "Guide",
+          "duration": "35 min"
+        }
+      ]
+    },
+    {
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "category": "Analytics & UI",
+      "estimated_hours": 7,
+      "description": "Track milestone statuses, completion percentages, and historical task activity across cohorts.",
+      "resources": [
+        {
+          "title": "Interactive Progress Dashboards in React",
+          "type": "Tutorial",
+          "duration": "35 min"
+        },
+        {
+          "title": "Time-Series Activity Aggregation with Pandas",
+          "type": "Docs",
+          "duration": "30 min"
+        }
+      ]
+    },
+    {
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "category": "Predictive Analytics",
+      "estimated_hours": 9,
+      "description": "Analyze velocity, risk indicators, and completion likelihood using Scikit-learn and NumPy.",
+      "resources": [
+        {
+          "title": "Scikit-learn Classification & Feature Importance",
+          "type": "Docs",
+          "duration": "45 min"
+        },
+        {
+          "title": "Interpretable Risk Scoring for EdTech",
+          "type": "Article",
+          "duration": "30 min"
+        }
+      ]
+    }
+  ],
+  "student_tasks": [
+    {
+      "id": "STU001-1",
+      "student_id": "STU001",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 6.5,
+      "updated_at": "2026-12-01",
+      "notes": "Validated schema and onboarding API."
+    },
+    {
+      "id": "STU001-2",
+      "student_id": "STU001",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-10-17",
+      "notes": "Implemented similarity scoring."
+    },
+    {
+      "id": "STU001-3",
+      "student_id": "STU001",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 7.0,
+      "updated_at": "2026-10-22",
+      "notes": "Added domain filter tags."
+    },
+    {
+      "id": "STU001-4",
+      "student_id": "STU001",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Completed",
+      "hours_spent": 8.5,
+      "updated_at": "2026-10-28",
+      "notes": "NLTK parser tested on 15 resumes."
+    },
+    {
+      "id": "STU001-5",
+      "student_id": "STU001",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-11-03",
+      "notes": "Intent flows finalized."
+    },
+    {
+      "id": "STU001-6",
+      "student_id": "STU001",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-08",
+      "notes": "Checksum verification live."
+    },
+    {
+      "id": "STU001-7",
+      "student_id": "STU001",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Completed",
+      "hours_spent": 5.0,
+      "updated_at": "2026-11-12",
+      "notes": "Rule matrix verified."
+    },
+    {
+      "id": "STU001-8",
+      "student_id": "STU001",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Completed",
+      "hours_spent": 9.0,
+      "updated_at": "2026-11-18",
+      "notes": "FAQ and live lookup integrated."
+    },
+    {
+      "id": "STU001-9",
+      "student_id": "STU001",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-11-23",
+      "notes": "Dashboard widgets complete."
+    },
+    {
+      "id": "STU001-10",
+      "student_id": "STU001",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Completed",
+      "hours_spent": 11.0,
+      "updated_at": "2026-11-28",
+      "notes": "Final analytics & report submitted."
+    },
+    {
+      "id": "STU002-1",
+      "student_id": "STU002",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-10-19",
+      "notes": "Onboarding form tested."
+    },
+    {
+      "id": "STU002-2",
+      "student_id": "STU002",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 8.5,
+      "updated_at": "2026-10-25",
+      "notes": "Content similarity model ready."
+    },
+    {
+      "id": "STU002-3",
+      "student_id": "STU002",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 7.0,
+      "updated_at": "2026-10-31",
+      "notes": "Topic tags mapped."
+    },
+    {
+      "id": "STU002-4",
+      "student_id": "STU002",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-11-06",
+      "notes": "Keyword extractor refined."
+    },
+    {
+      "id": "STU002-5",
+      "student_id": "STU002",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-11-12",
+      "notes": "Role roadmaps added."
+    },
+    {
+      "id": "STU002-6",
+      "student_id": "STU002",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-17",
+      "notes": "Verification endpoint passing."
+    },
+    {
+      "id": "STU002-7",
+      "student_id": "STU002",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-22",
+      "notes": "All edge cases checked."
+    },
+    {
+      "id": "STU002-8",
+      "student_id": "STU002",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-11-26",
+      "notes": "NLTK pipeline tested."
+    },
+    {
+      "id": "STU002-9",
+      "student_id": "STU002",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Review",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-30",
+      "notes": "Submitted for mentor UI review."
+    },
+    {
+      "id": "STU002-10",
+      "student_id": "STU002",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "In Progress",
+      "hours_spent": 4.5,
+      "updated_at": "2026-12-01",
+      "notes": "Building prediction metrics."
+    },
+    {
+      "id": "STU003-1",
+      "student_id": "STU003",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-10-18",
+      "notes": "Completed basic validation."
+    },
+    {
+      "id": "STU003-2",
+      "student_id": "STU003",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-10-29",
+      "notes": "Initial recommender complete."
+    },
+    {
+      "id": "STU003-3",
+      "student_id": "STU003",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "In Progress",
+      "hours_spent": 2.5,
+      "updated_at": "2026-11-10",
+      "notes": "Blocked on topic dataset formatting."
+    },
+    {
+      "id": "STU003-4",
+      "student_id": "STU003",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-5",
+      "student_id": "STU003",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-6",
+      "student_id": "STU003",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-7",
+      "student_id": "STU003",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-8",
+      "student_id": "STU003",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-9",
+      "student_id": "STU003",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU003-10",
+      "student_id": "STU003",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-10",
+      "notes": ""
+    },
+    {
+      "id": "STU004-1",
+      "student_id": "STU004",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-10-27",
+      "notes": "Registration endpoint done."
+    },
+    {
+      "id": "STU004-2",
+      "student_id": "STU004",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-11-02",
+      "notes": "Evaluated similarity weights."
+    },
+    {
+      "id": "STU004-3",
+      "student_id": "STU004",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 7.0,
+      "updated_at": "2026-11-08",
+      "notes": "Added NLP keyword matching."
+    },
+    {
+      "id": "STU004-4",
+      "student_id": "STU004",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-11-14",
+      "notes": "Skill extraction working."
+    },
+    {
+      "id": "STU004-5",
+      "student_id": "STU004",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Completed",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-19",
+      "notes": "Guidance prompts finalized."
+    },
+    {
+      "id": "STU004-6",
+      "student_id": "STU004",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Completed",
+      "hours_spent": 5.0,
+      "updated_at": "2026-11-23",
+      "notes": "Verification tests passed."
+    },
+    {
+      "id": "STU004-7",
+      "student_id": "STU004",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Review",
+      "hours_spent": 4.5,
+      "updated_at": "2026-11-27",
+      "notes": "Awaiting mentor sign-off."
+    },
+    {
+      "id": "STU004-8",
+      "student_id": "STU004",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Review",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-29",
+      "notes": "Ready for QA review."
+    },
+    {
+      "id": "STU004-9",
+      "student_id": "STU004",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "In Progress",
+      "hours_spent": 3.5,
+      "updated_at": "2026-11-30",
+      "notes": "Working on chart tooltips."
+    },
+    {
+      "id": "STU004-10",
+      "student_id": "STU004",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-22",
+      "notes": ""
+    },
+    {
+      "id": "STU005-1",
+      "student_id": "STU005",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-10-20",
+      "notes": "Setup completed."
+    },
+    {
+      "id": "STU005-2",
+      "student_id": "STU005",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-10-28",
+      "notes": "Baseline logic complete."
+    },
+    {
+      "id": "STU005-3",
+      "student_id": "STU005",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-05",
+      "notes": "Completed with unit tests."
+    },
+    {
+      "id": "STU005-4",
+      "student_id": "STU005",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Completed",
+      "hours_spent": 7.0,
+      "updated_at": "2026-11-12",
+      "notes": "Tokenizer pipeline done."
+    },
+    {
+      "id": "STU005-5",
+      "student_id": "STU005",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Review",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-19",
+      "notes": "Pending feedback on recommendations."
+    },
+    {
+      "id": "STU005-6",
+      "student_id": "STU005",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "In Progress",
+      "hours_spent": 2.5,
+      "updated_at": "2026-11-21",
+      "notes": "Drafting verification validator."
+    },
+    {
+      "id": "STU005-7",
+      "student_id": "STU005",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-14",
+      "notes": ""
+    },
+    {
+      "id": "STU005-8",
+      "student_id": "STU005",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-14",
+      "notes": ""
+    },
+    {
+      "id": "STU005-9",
+      "student_id": "STU005",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-14",
+      "notes": ""
+    },
+    {
+      "id": "STU005-10",
+      "student_id": "STU005",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-14",
+      "notes": ""
+    },
+    {
+      "id": "STU006-1",
+      "student_id": "STU006",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-08",
+      "notes": "Done on schedule."
+    },
+    {
+      "id": "STU006-2",
+      "student_id": "STU006",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-11-13",
+      "notes": "Scored recommendations accurately."
+    },
+    {
+      "id": "STU006-3",
+      "student_id": "STU006",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-18",
+      "notes": "UI and API connected."
+    },
+    {
+      "id": "STU006-4",
+      "student_id": "STU006",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "Completed",
+      "hours_spent": 8.0,
+      "updated_at": "2026-11-24",
+      "notes": "Added section checks."
+    },
+    {
+      "id": "STU006-5",
+      "student_id": "STU006",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Completed",
+      "hours_spent": 6.5,
+      "updated_at": "2026-11-28",
+      "notes": "Completed career tracks."
+    },
+    {
+      "id": "STU006-6",
+      "student_id": "STU006",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "In Progress",
+      "hours_spent": 3.0,
+      "updated_at": "2026-11-30",
+      "notes": "Implementing QR metadata check."
+    },
+    {
+      "id": "STU006-7",
+      "student_id": "STU006",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "In Progress",
+      "hours_spent": 2.0,
+      "updated_at": "2026-11-30",
+      "notes": "Drafting threshold rules."
+    },
+    {
+      "id": "STU006-8",
+      "student_id": "STU006",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-05",
+      "notes": ""
+    },
+    {
+      "id": "STU006-9",
+      "student_id": "STU006",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-05",
+      "notes": ""
+    },
+    {
+      "id": "STU006-10",
+      "student_id": "STU006",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-05",
+      "notes": ""
+    },
+    {
+      "id": "STU007-1",
+      "student_id": "STU007",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-10-25",
+      "notes": "Completed onboarding module."
+    },
+    {
+      "id": "STU007-2",
+      "student_id": "STU007",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 7.0,
+      "updated_at": "2026-11-04",
+      "notes": "Built initial scoring."
+    },
+    {
+      "id": "STU007-3",
+      "student_id": "STU007",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "Completed",
+      "hours_spent": 6.0,
+      "updated_at": "2026-11-14",
+      "notes": "Topic API working."
+    },
+    {
+      "id": "STU007-4",
+      "student_id": "STU007",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "In Progress",
+      "hours_spent": 2.0,
+      "updated_at": "2026-11-18",
+      "notes": "Paused during exam week."
+    },
+    {
+      "id": "STU007-5",
+      "student_id": "STU007",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU007-6",
+      "student_id": "STU007",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU007-7",
+      "student_id": "STU007",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU007-8",
+      "student_id": "STU007",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU007-9",
+      "student_id": "STU007",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU007-10",
+      "student_id": "STU007",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-10-18",
+      "notes": ""
+    },
+    {
+      "id": "STU008-1",
+      "student_id": "STU008",
+      "task_number": 1,
+      "task_name": "Registration Assistant",
+      "status": "Completed",
+      "hours_spent": 5.5,
+      "updated_at": "2026-11-21",
+      "notes": "Great start on API validation."
+    },
+    {
+      "id": "STU008-2",
+      "student_id": "STU008",
+      "task_number": 2,
+      "task_name": "Recommendation Engine",
+      "status": "Completed",
+      "hours_spent": 7.5,
+      "updated_at": "2026-11-27",
+      "notes": "Tested cosine similarity."
+    },
+    {
+      "id": "STU008-3",
+      "student_id": "STU008",
+      "task_number": 3,
+      "task_name": "Project Topic Recommender",
+      "status": "In Progress",
+      "hours_spent": 4.0,
+      "updated_at": "2026-12-01",
+      "notes": "Mapping project categories."
+    },
+    {
+      "id": "STU008-4",
+      "student_id": "STU008",
+      "task_number": 4,
+      "task_name": "Resume Reviewer",
+      "status": "In Progress",
+      "hours_spent": 2.0,
+      "updated_at": "2026-12-01",
+      "notes": "Setting up NLTK tokenizer."
+    },
+    {
+      "id": "STU008-5",
+      "student_id": "STU008",
+      "task_number": 5,
+      "task_name": "Career Guidance Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    },
+    {
+      "id": "STU008-6",
+      "student_id": "STU008",
+      "task_number": 6,
+      "task_name": "Certificate Verification",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    },
+    {
+      "id": "STU008-7",
+      "student_id": "STU008",
+      "task_number": 7,
+      "task_name": "Eligibility Checker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    },
+    {
+      "id": "STU008-8",
+      "student_id": "STU008",
+      "task_number": 8,
+      "task_name": "Query Assistant",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    },
+    {
+      "id": "STU008-9",
+      "student_id": "STU008",
+      "task_number": 9,
+      "task_name": "Progress Tracker",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    },
+    {
+      "id": "STU008-10",
+      "student_id": "STU008",
+      "task_number": 10,
+      "task_name": "Performance Analyzer",
+      "status": "Not Started",
+      "hours_spent": 0.0,
+      "updated_at": "2026-11-16",
+      "notes": ""
+    }
+  ]
+}
